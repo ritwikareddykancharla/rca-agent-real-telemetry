@@ -1,0 +1,55 @@
+[project]
+name = "rca-agent-real-telemetry"
+version = "0.1.0"
+description = "Root-cause agent over recorded RCAEval telemetry, with evidence checks, abstention, checkpoint replay, and a BARO baseline."
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "rcaeval",
+    "scikit-learn>=1.5",
+    "requests>=2.34.2",
+    "tqdm>=4.70.1",
+    "drain3>=0.9.11",
+]
+
+[project.optional-dependencies]
+bedrock = ["boto3>=1.40", "botocore[crt]>=1.40"]
+data = ["huggingface_hub>=0.30"]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.27",
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rca_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests", "bench"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"bench/*" = ["E501"]
+"doc/*" = ["E501", "I001"]
+
+[tool.uv.sources]
+rcaeval = { git = "https://github.com/phamquiluan/RCAEval", rev = "3c3e25f3f50a511beb777117b63ead4acb8fdf5a" }

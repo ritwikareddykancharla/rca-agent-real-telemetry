@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Root-cause analysis agents on recorded microservice incidents from RCAEval RE2-OB, compared with BARO, with evidence checks, an abstention ablation and checkpoint replay.">
+  <title>Root-cause agents on recorded microservice incidents</title>
+  <script>try{var q=new URLSearchParams(location.search).get("theme");var t=q||localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<header class="site"><div class="bar">
+  <a class="brand" href="#top"><span class="mark">RK</span><span>rca-agent-real-telemetry</span></a>
+  <nav aria-label="Sections">
+    <a href="#explorer">Incidents</a>
+    <a href="#results">Results</a>
+    <a href="#abstention">Abstention</a>
+    <a href="#cost">Cost</a>
+    <a href="#errors">Errors</a>
+    <a href="#method">Method</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch between light and dark theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+</div></header>
+
+<main><article class="demo"><div class="wrap">
+  <header class="post-head">
+    <div>
+      <p class="eyebrow">RCAEval RE2-OB, 90 recorded incidents</p>
+      <h1 class="post-title">Root-cause agents on recorded microservice incidents, checked against a statistical baseline</h1>
+      <p class="meta"><span>Ritwika Kancharla</span><span>December 2026</span><span>Labels from the benchmark, not the author</span><span><a href="https://github.com/phamquiluan/RCAEval">RCAEval</a></span></p>
+    </div>
+    <p class="question"><b>The question</b>Given the metrics, logs and traces of a real incident, can an agent name the service and fault type, cite evidence that is actually anomalous, and decline when that evidence has been removed? How does it compare with BARO, a published non-LLM method, run on the same cases?</p>
+    <div class="toc"><a class="chip" href="#explorer">1. Incidents</a><a class="chip" href="#results">2. Results</a><a class="chip" href="#abstention">3. Abstention</a><a class="chip" href="#cost">4. Cost and latency</a><a class="chip" href="#errors">5. Errors</a><a class="chip" href="#method">6. Method</a></div>
+  </header>
+
+  <div class="post-grid">
+    <aside class="side" aria-label="Contents">
+      <p class="side-k">Contents</p>
+      <ol class="side-list">
+        <li><a href="#explorer"><span class="sn">01</span><span>Incidents</span></a></li>
+        <li><a href="#results"><span class="sn">02</span><span>Results</span></a></li>
+        <li><a href="#abstention"><span class="sn">03</span><span>Abstention</span></a></li>
+        <li><a href="#cost"><span class="sn">04</span><span>Cost and latency</span></a></li>
+        <li><a href="#errors"><span class="sn">05</span><span>Errors</span></a></li>
+        <li><a href="#method"><span class="sn">06</span><span>Method</span></a></li>
+      </ol>
+    </aside>
+
+    <div class="post-body">
+      <div class="tldr"><p class="tk">Abstract</p><div id="abstract"><p>Loading results.</p></div></div>
+
+      <h2 id="explorer"><span class="num">01</span>Incidents</h2>
+      <p>Each row is one service of the Online Boutique shop. A line is the robust z-score of one metric in 15-second buckets, against the ten minutes before the alarm. The vertical line marks the fault injection. Numbered markers are the agent's tool calls in the order it made them, placed on the service and time window each call asked about. Shaded windows are the evidence the agent cited; a dashed red outline means the evidence check rejected that citation.</p>
+      <figure class="fig"><div class="plate">
+        <div class="controls">
+          <label class="ctl">Incident<select id="case-sel"></select></label>
+          <div class="ctl"><span id="variant-l">Telemetry</span><div class="seg" role="group" aria-labelledby="variant-l" id="variant-seg"><button type="button" data-v="original" aria-pressed="true">as recorded</button><button type="button" data-v="mask_root_cause" aria-pressed="false">root cause masked</button></div></div>
+          <label class="ctl">Arm<select id="arm-sel"></select></label>
+          <div class="ctl"><span id="rep-l">Repeat</span><div class="seg" role="group" aria-labelledby="rep-l" id="rep-seg"></div></div>
+        </div>
+        <div class="explorer">
+          <div class="timeline" id="timeline"><p class="empty">Loading incident.</p></div>
+          <div class="panel" id="panel"></div>
+        </div>
+        <div class="legend" aria-hidden="true"><span><i class="lg-main"></i>metric with the largest move</span><span><i class="lg-cited"></i>cited metric</span><span><i class="lg-band"></i>cited window, check passed</span><span><i class="lg-fail"></i>cited window, check failed</span><span><i class="lg-pin"></i>tool call, in order</span></div>
+      </div>
+      <figcaption><b>Figure 1.</b> One recorded investigation per selection, drawn from the trace files. The side panel compares the verdict with the benchmark label and with the BARO ranking for the same telemetry. With "root cause masked" the faulty service's post-alarm data is replaced by its own pre-alarm data, so the expected answer is to abstain.</figcaption></figure>
+
+      <h2 id="results"><span class="num">02</span>Results</h2>
+      <p>Test split: 60 incidents (repetitions 2 and 3 of each service and fault), each model arm run three times per incident, except single-shot Sonnet, run once to stay within the budget. Intervals are 95% bootstrap intervals over incidents. BARO is deterministic and runs once.</p>
+      <figure class="fig"><div class="plate chart" id="acc-chart"></div>
+      <figcaption><b>Figure 2.</b> Top-1 service accuracy with 95% intervals. Hollow markers are the statistical baselines.</figcaption></figure>
+      <div class="tablewrap" id="results-table"></div>
+      <div id="compare-notes"></div>
+
+      <h2 id="abstention"><span class="num">03</span>Abstention</h2>
+      <p>The ablation set takes the 30 repetition-2 test incidents and replaces every post-alarm signal of the faulty service (its metrics, its logs, its spans and the client spans that call it) with its own pre-alarm data. Callers still show symptoms. The correct output is to abstain, and naming any service counts as wrong. Precision and recall pool the ablated runs (should abstain) with the original runs (should answer).</p>
+      <figure class="fig"><div class="plate chart" id="abst-chart"></div>
+      <figcaption><b>Figure 3.</b> Each arm's abstention rate on masked incidents against its top-1 accuracy on recorded incidents. Up and to the right is better on both.</figcaption></figure>
+      <div class="tablewrap" id="abst-table"></div>
+
+      <h2 id="cost"><span class="num">04</span>Cost and latency</h2>
+      <p>Cost is computed from the token counts Bedrock returned and the list prices recorded in the results file. Latency is wall time per run, including tool execution.</p>
+      <div class="tablewrap" id="cost-table"></div>
+
+      <h2 id="errors"><span class="num">05</span>Errors</h2>
+      <p>Every failed test run is put in one category by a rule on the trace (named service against the label and the call graph). Example traces for each category are in <code>bench/traces/</code>.</p>
+      <div class="tablewrap" id="err-table"></div>
+
+      <h2 id="method"><span class="num">06</span>Method</h2>
+      <div id="method-body">
+        <p><strong>Data.</strong> All 90 RE2-OB incidents from the RCAEval dataset on Hugging Face, pinned to one revision with a checksum per file: five services with an injected fault (checkoutservice, currencyservice, emailservice, productcatalogservice, recommendationservice), six fault types (cpu, mem, disk, delay, loss, socket), three repetitions. Repetition 1 was used to write the prompts and pick the BARO abstention threshold; repetitions 2 and 3 are the test split.</p>
+        <p><strong>Tools.</strong> Read-only: list services, call graph from traces, anomaly scan, metric query with a time window, log search grouped by template, per-operation trace statistics, and the verdict. Every series a tool returns carries an id that encodes its service, signal and window.</p>
+        <p><strong>Evidence check.</strong> A verdict's evidence holds when it cites at least one anomaly series, every cited id was returned by a tool during that run, and every cited window has at least two post-alarm buckets with robust z above 3 that also differ from the baseline median by more than 10%.</p>
+        <p><strong>Replay.</strong> Every model turn and tool result is recorded. Replaying a trace feeds the recorded model turns back and re-runs the tools; a run is reproduced when every tool result, the verdict and the evidence check come out byte for byte the same.</p>
+        <div id="replay-note"></div>
+      </div>
+    </div>
+  </div>
+</div></article></main>
+<footer class="site-foot"><div class="wrap"><span>Ritwika Kancharla, 2026</span><span>Numbers on this page are read from bench/results/results.json</span></div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

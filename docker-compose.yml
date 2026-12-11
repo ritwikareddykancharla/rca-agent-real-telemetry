@@ -1,0 +1,22 @@
+# Unbuilt and untested: Docker is not installed on the machine this was written on.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      AWS_REGION: us-west-2
+      RCA_ALLOW_LIVE: "0"
+    volumes:
+      # downloaded cases (make data) and recorded traces, mounted read-only
+      - ./data:/app/data:ro
+      - ./bench/results:/app/bench/results:ro
+
+  # docker compose run --rm data
+  data:
+    build: .
+    profiles: ["data"]
+    command: ["uv", "run", "--no-dev", "python", "bench/download_data.py"]
+    volumes:
+      - ./data:/app/data
+      - ./bench:/app/bench

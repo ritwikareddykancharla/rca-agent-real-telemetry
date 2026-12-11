@@ -1,0 +1,234 @@
+{
+ "arm": "single-shot-sonnet-5.5",
+ "case": "re2ob_checkoutservice_delay_2~mask_root_cause",
+ "cost_usd": 0.017676,
+ "error": null,
+ "evidence_check": {
+  "cites_anomaly": true,
+  "holds": true,
+  "items": [
+   {
+    "anomalous": true,
+    "exists": true,
+    "id": "metric:emailservice_latency@0..600",
+    "max_abs_z": 16590.23175068425,
+    "ok": true,
+    "reason": "38 of 40 post-alarm buckets beyond |z|>3",
+    "returned_by_tool": true,
+    "services": [
+     "emailservice"
+    ]
+   },
+   {
+    "anomalous": true,
+    "exists": true,
+    "id": "metric:shippingservice_latency@0..600",
+    "max_abs_z": 3401.910827507805,
+    "ok": true,
+    "reason": "35 of 40 post-alarm buckets beyond |z|>3",
+    "returned_by_tool": true,
+    "services": [
+     "shippingservice"
+    ]
+   },
+   {
+    "anomalous": true,
+    "exists": true,
+    "id": "metric:paymentservice_latency@0..600",
+    "max_abs_z": 147.68224735441032,
+    "ok": true,
+    "reason": "38 of 40 post-alarm buckets beyond |z|>3",
+    "returned_by_tool": true,
+    "services": [
+     "paymentservice"
+    ]
+   },
+   {
+    "anomalous": null,
+    "exists": true,
+    "id": "graph:checkoutservice->emailservice",
+    "max_abs_z": 0.0,
+    "ok": true,
+    "reason": "call edge",
+    "returned_by_tool": true,
+    "services": [
+     "checkoutservice",
+     "emailservice"
+    ]
+   },
+   {
+    "anomalous": null,
+    "exists": true,
+    "id": "graph:checkoutservice->paymentservice",
+    "max_abs_z": 0.0,
+    "ok": true,
+    "reason": "call edge",
+    "returned_by_tool": true,
+    "services": [
+     "checkoutservice",
+     "paymentservice"
+    ]
+   },
+   {
+    "anomalous": true,
+    "exists": true,
+    "id": "trace:checkoutservice|op6|p90@0..600",
+    "max_abs_z": 6.496347188112041,
+    "ok": true,
+    "reason": "2 of 40 post-alarm buckets beyond |z|>3",
+    "returned_by_tool": true,
+    "services": [
+     "checkoutservice",
+     "paymentservice"
+    ]
+   }
+  ],
+  "on_named_service": true,
+  "reason": "every cited item exists, was returned by a tool, and is anomalous"
+ },
+ "first_user_message": "Telemetry summary:\n{\"alarm\":\"An alert fired at t=0. Telemetry covers t=-600..600 s; -600..0 is the baseline.\",\"call_graph\":[{\"callee\":\"currencyservice\",\"caller\":\"checkoutservice\",\"calls\":2238,\"id\":\"graph:checkoutservice->currencyservice\"},{\"callee\":\"emailservice\",\"caller\":\"checkoutservice\",\"calls\":618,\"id\":\"graph:checkoutservice->emailservice\"},{\"callee\":\"paymentservice\",\"caller\":\"checkoutservice\",\"calls\":619,\"id\":\"graph:checkoutservice->paymentservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"checkoutservice\",\"calls\":1619,\"id\":\"graph:checkoutservice->productcatalogservice\"},{\"callee\":\"checkoutservice\",\"caller\":\"frontend\",\"calls\":621,\"id\":\"graph:frontend->checkoutservice\"},{\"callee\":\"currencyservice\",\"caller\":\"frontend\",\"calls\":54473,\"id\":\"graph:frontend->currencyservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"frontend\",\"calls\":86686,\"id\":\"graph:frontend->productcatalogservice\"},{\"callee\":\"recommendationservice\",\"caller\":\"frontend\",\"calls\":13238,\"id\":\"graph:frontend->recommendationservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"recommendationservice\",\"calls\":13238,\"id\":\"graph:recommendationservice->productcatalogservice\"}],\"note\":\"score / max_post_alarm_z = largest |robust z| of a 15 s bucket after t=0 vs t<0\",\"services\":[{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"adservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"cartservice\"},{\"metrics\":[\"cpu\",\"mem\",\"socket\",\"workload\",\"latency\"],\"service\":\"checkoutservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"currencyservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"emailservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"error\",\"latency\"],\"service\":\"frontend\"},{\"metrics\":[\"workload\",\"error\"],\"service\":\"frontend-external\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"paymentservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"productcatalogservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"recommendationservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\"],\"service\":\"redis\"},{\"metrics\":[\"cpu\",\"mem\",\"socket\",\"workload\",\"latency\"],\"service\":\"shippingservice\"}],\"suspect_service_metrics\":{\"adservice\":[{\"baseline_median\":0.7883,\"id\":\"metric:adservice_cpu@-600..600\",\"max_post_alarm_z\":26.77},{\"baseline_median\":107374592.0,\"id\":\"metric:adservice_mem@-600..600\",\"max_post_alarm_z\":2.32},{\"baseline_median\":59508.1711,\"id\":\"metric:adservice_diskio@-600..600\",\"max_post_alarm_z\":1.51},{\"baseline_median\":4.0,\"id\":\"metric:adservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":14.9223,\"id\":\"metric:adservice_workload@-600..600\",\"max_post_alarm_z\":1.83},{\"baseline_median\":0.0046,\"id\":\"metric:adservice_latency@-600..600\",\"max_post_alarm_z\":7.82}],\"cartservice\":[{\"baseline_median\":2.3519,\"id\":\"metric:cartservice_cpu@-600..600\",\"max_post_alarm_z\":1.59},{\"baseline_median\":44627968.0,\"id\":\"metric:cartservice_mem@-600..600\",\"max_post_alarm_z\":0.81},{\"baseline_median\":0.0,\"id\":\"metric:cartservice_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":4.0,\"id\":\"metric:cartservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":25.1466,\"id\":\"metric:cartservice_workload@-600..600\",\"max_post_alarm_z\":1.48},{\"baseline_median\":0.0048,\"id\":\"metric:cartservice_latency@-600..600\",\"max_post_alarm_z\":14.1}],\"emailservice\":[{\"baseline_median\":0.3079,\"id\":\"metric:emailservice_cpu@-600..600\",\"max_post_alarm_z\":1.1},{\"baseline_median\":43504844.8,\"id\":\"metric:emailservice_mem@-600..600\",\"max_post_alarm_z\":1.57},{\"baseline_median\":0.0,\"id\":\"metric:emailservice_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":3.0,\"id\":\"metric:emailservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":0.8598,\"id\":\"metric:emailservice_workload@-600..600\",\"max_post_alarm_z\":2.18},{\"baseline_median\":0.0046,\"id\":\"metric:emailservice_latency@-600..600\",\"max_post_alarm_z\":16590.23}],\"paymentservice\":[{\"baseline_median\":0.6093,\"id\":\"metric:paymentservice_cpu@-600..600\",\"max_post_alarm_z\":2.77},{\"baseline_median\":44975718.4,\"id\":\"metric:paymentservice_mem@-600..600\",\"max_post_alarm_z\":3.89},{\"baseline_median\":0.0,\"id\":\"metric:paymentservice_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":3.0,\"id\":\"metric:paymentservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":0.829,\"id\":\"metric:paymentservice_workload@-600..600\",\"max_post_alarm_z\":2.16},{\"baseline_median\":0.0056,\"id\":\"metric:paymentservice_latency@-600..600\",\"max_post_alarm_z\":147.68}],\"shippingservice\":[{\"baseline_median\":0.2692,\"id\":\"metric:shippingservice_cpu@-600..600\",\"max_post_alarm_z\":1.8},{\"baseline_median\":8941568.0,\"id\":\"metric:shippingservice_mem@-600..600\",\"max_post_alarm_z\":7.83},{\"baseline_median\":2.0,\"id\":\"metric:shippingservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":7.4134,\"id\":\"metric:shippingservice_workload@-600..600\",\"max_post_alarm_z\":1.51},{\"baseline_median\":0.0046,\"id\":\"metric:shippingservice_latency@-600..600\",\"max_post_alarm_z\":3401.91}]},\"top_log_template_anomalies\":[{\"direction\":\"up\",\"id\":\"log:redis:09b54da9@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * <n> changes in <n> seconds. Saving...\"},{\"direction\":\"up\",\"id\":\"log:redis:2165b181@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * Background saving started by pid <n>\"},{\"direction\":\"up\",\"id\":\"log:redis:245f5438@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:C <n> Jan <n> <n>:<n>:<n> * DB saved on disk\"},{\"direction\":\"up\",\"id\":\"log:redis:5f8527d5@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * Background saving terminated with success\"},{\"direction\":\"up\",\"id\":\"log:redis:92d33b8d@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:C <n> Jan <n> <n>:<n>:<n> * Fork CoW for RDB: current <n> MB, peak <n> MB, average <n> MB\"},{\"direction\":\"up\",\"id\":\"log:checkoutservice:2e4246d6@0..600\",\"median_change_pct\":0.0,\"score\":4.0,\"template\":\"[PlaceOrder] user_id=\\\"<*>\\\" user_currency=\\\"EUR\"},{\"direction\":\"up\",\"id\":\"log:checkoutservice:433eb5db@0..600\",\"median_change_pct\":0.0,\"score\":4.0,\"template\":\"payment went through (transaction_id: <id>)\"},{\"direction\":\"up\",\"id\":\"log:checkoutservice:f92a5515@0..600\",\"median_change_pct\":0.0,\"score\":4.0,\"template\":\"order confirmation email sent to \\\"someone@example.com\"}],\"top_metric_anomalies\":[{\"direction\":\"up\",\"id\":\"metric:emailservice_latency@0..600\",\"median_change_pct\":4675.9,\"score\":16590.23},{\"direction\":\"up\",\"id\":\"metric:shippingservice_latency@0..600\",\"median_change_pct\":2217.5,\"score\":3401.91},{\"direction\":\"up\",\"id\":\"metric:paymentservice_latency@0..600\",\"median_change_pct\":3803.9,\"score\":147.68},{\"direction\":\"up\",\"id\":\"metric:adservice_cpu@0..600\",\"median_change_pct\":-8.3,\"score\":26.77},{\"direction\":\"up\",\"id\":\"metric:cartservice_latency@0..600\",\"median_change_pct\":2.1,\"score\":14.1},{\"direction\":\"down\",\"id\":\"metric:shippingservice_mem@0..600\",\"median_change_pct\":-0.5,\"score\":7.83},{\"direction\":\"up\",\"id\":\"metric:adservice_latency@0..600\",\"median_change_pct\":-0.0,\"score\":7.82},{\"direction\":\"up\",\"id\":\"metric:redis_mem@0..600\",\"median_change_pct\":-0.1,\"score\":6.9},{\"direction\":\"down\",\"id\":\"metric:redis_cpu@0..600\",\"median_change_pct\":-0.6,\"score\":6.42},{\"direction\":\"up\",\"id\":\"metric:recommendationservice_mem@0..600\",\"median_change_pct\":0.1,\"score\":5.67},{\"direction\":\"down\",\"id\":\"metric:currencyservice_cpu@0..600\",\"median_change_pct\":-1.7,\"score\":4.78},{\"direction\":\"up\",\"id\":\"metric:productcatalogservice_latency@0..600\",\"median_change_pct\":1.0,\"score\":4.34}],\"top_trace_anomalies\":[{\"direction\":\"up\",\"id\":\"trace:frontend|op3|p90@0..600\",\"median_change_pct\":-1.8,\"operation\":\"hipstershop.CartService/GetCart\",\"score\":208.23},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op2|p90@0..600\",\"median_change_pct\":0.0,\"operation\":\"hipstershop.CartService/GetCart\",\"score\":163.47},{\"direction\":\"up\",\"id\":\"trace:productcatalogservice|op0|p90@0..600\",\"median_change_pct\":4.0,\"operation\":\"grpc.health.v1.Health/Check\",\"score\":18.33},{\"direction\":\"up\",\"id\":\"trace:frontend|op2|p90@0..600\",\"median_change_pct\":0.8,\"operation\":\"hipstershop.CartService/AddItem\",\"score\":15.61},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op0|p90@0..600\",\"median_change_pct\":0.0,\"operation\":\"grpc.health.v1.Health/Check\",\"score\":12.5},{\"direction\":\"up\",\"id\":\"trace:productcatalogservice|op2|p90@0..600\",\"median_change_pct\":1.8,\"operation\":\"hipstershop.ProductCatalogService/ListProducts\",\"score\":10.0},{\"direction\":\"up\",\"id\":\"trace:frontend|op0|p90@0..600\",\"median_change_pct\":3.5,\"operation\":\"frontend\",\"score\":7.51},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op6|p90@0..600\",\"median_change_pct\":0.0,\"operation\":\"hipstershop.PaymentService/Charge\",\"score\":6.5},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op1|p90@0..600\",\"median_change_pct\":0.0,\"operation\":\"hipstershop.CartService/EmptyCart\",\"score\":5.96},{\"direction\":\"up\",\"id\":\"trace:paymentservice|op1|p90@0..600\",\"median_change_pct\":-7.1,\"operation\":\"grpc.hipstershop.PaymentService/Charge\",\"score\":5.53}]}",
+ "label": {
+  "fault": "delay",
+  "service": "checkoutservice"
+ },
+ "model": "us.anthropic.claude-sonnet-5-5",
+ "model_ms": 7727.5,
+ "n_tool_calls": 0,
+ "prompt_version": "v2",
+ "repeat": 0,
+ "returned_ids": [
+  "graph:checkoutservice->currencyservice",
+  "graph:checkoutservice->emailservice",
+  "graph:checkoutservice->paymentservice",
+  "graph:checkoutservice->productcatalogservice",
+  "graph:frontend->checkoutservice",
+  "graph:frontend->currencyservice",
+  "graph:frontend->productcatalogservice",
+  "graph:frontend->recommendationservice",
+  "graph:recommendationservice->productcatalogservice",
+  "log:checkoutservice:2e4246d6@0..600",
+  "log:checkoutservice:433eb5db@0..600",
+  "log:checkoutservice:f92a5515@0..600",
+  "log:redis:09b54da9@0..600",
+  "log:redis:2165b181@0..600",
+  "log:redis:245f5438@0..600",
+  "log:redis:5f8527d5@0..600",
+  "log:redis:92d33b8d@0..600",
+  "metric:adservice_cpu@-600..600",
+  "metric:adservice_cpu@0..600",
+  "metric:adservice_diskio@-600..600",
+  "metric:adservice_latency@-600..600",
+  "metric:adservice_latency@0..600",
+  "metric:adservice_mem@-600..600",
+  "metric:adservice_socket@-600..600",
+  "metric:adservice_workload@-600..600",
+  "metric:cartservice_cpu@-600..600",
+  "metric:cartservice_diskio@-600..600",
+  "metric:cartservice_latency@-600..600",
+  "metric:cartservice_latency@0..600",
+  "metric:cartservice_mem@-600..600",
+  "metric:cartservice_socket@-600..600",
+  "metric:cartservice_workload@-600..600",
+  "metric:currencyservice_cpu@0..600",
+  "metric:emailservice_cpu@-600..600",
+  "metric:emailservice_diskio@-600..600",
+  "metric:emailservice_latency@-600..600",
+  "metric:emailservice_latency@0..600",
+  "metric:emailservice_mem@-600..600",
+  "metric:emailservice_socket@-600..600",
+  "metric:emailservice_workload@-600..600",
+  "metric:paymentservice_cpu@-600..600",
+  "metric:paymentservice_diskio@-600..600",
+  "metric:paymentservice_latency@-600..600",
+  "metric:paymentservice_latency@0..600",
+  "metric:paymentservice_mem@-600..600",
+  "metric:paymentservice_socket@-600..600",
+  "metric:paymentservice_workload@-600..600",
+  "metric:productcatalogservice_latency@0..600",
+  "metric:recommendationservice_mem@0..600",
+  "metric:redis_cpu@0..600",
+  "metric:redis_mem@0..600",
+  "metric:shippingservice_cpu@-600..600",
+  "metric:shippingservice_latency@-600..600",
+  "metric:shippingservice_latency@0..600",
+  "metric:shippingservice_mem@-600..600",
+  "metric:shippingservice_mem@0..600",
+  "metric:shippingservice_socket@-600..600",
+  "metric:shippingservice_workload@-600..600",
+  "trace:checkoutservice|op0|p90@0..600",
+  "trace:checkoutservice|op1|p90@0..600",
+  "trace:checkoutservice|op2|p90@0..600",
+  "trace:checkoutservice|op6|p90@0..600",
+  "trace:frontend|op0|p90@0..600",
+  "trace:frontend|op2|p90@0..600",
+  "trace:frontend|op3|p90@0..600",
+  "trace:paymentservice|op1|p90@0..600",
+  "trace:productcatalogservice|op0|p90@0..600",
+  "trace:productcatalogservice|op2|p90@0..600"
+ ],
+ "run_id": "445e46aa10d3",
+ "simulated": false,
+ "status": "submitted",
+ "steps": [
+  {
+   "i": 0,
+   "model_turn": {
+    "latency_ms": 7727.5,
+    "message": {
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "signature": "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",
+         "text": ""
+        }
+       }
+      },
+      {
+       "text": "{\"abstain\":false,\"root_cause_service\":\"checkoutservice\",\"fault_type\":\"delay\",\"ranked_services\":[\"checkoutservice\",\"emailservice\",\"paymentservice\"],\"evidence\":[\"metric:emailservice_latency@0..600\",\"metric:shippingservice_latency@0..600\",\"metric:paymentservice_latency@0..600\",\"graph:checkoutservice->emailservice\",\"graph:checkoutservice->paymentservice\",\"trace:checkoutservice|op6|p90@0..600\"],\"confidence\":0.45,\"reason\":\"Latency rose roughly 22-47x (median change) on emailservice, shippingservice and paymentservice after the alarm, while their cpu, mem, socket and diskio stayed flat. That pattern points to network delay, not resource stress. These three services are called only by checkoutservice, so the shared cause is more likely on checkoutservice's side (delay on its outbound calls) than three separate faults. Supporting signs are the raised p90 for checkoutservice's PaymentService/Charge call and the checkoutservice log anomalies. Confidence is limited because checkoutservice's own latency is not in the suspect metrics, and the checkoutservice->shippingservice edge is absent from the call graph.\"}"
+      }
+     ],
+     "role": "assistant"
+    },
+    "model": "us.anthropic.claude-sonnet-5-5",
+    "simulated": false,
+    "stop_reason": "end_turn",
+    "usage": {
+     "cache_read_tokens": 644,
+     "cache_write_tokens": 0,
+     "input_tokens": 4351,
+     "output_tokens": 891
+    }
+   },
+   "tool_calls": []
+  }
+ ],
+ "usage": {
+  "cache_read_tokens": 644,
+  "cache_write_tokens": 0,
+  "input_tokens": 4351,
+  "output_tokens": 891
+ },
+ "variant": "mask_root_cause",
+ "verdict": {
+  "abstain": false,
+  "confidence": 0.45,
+  "evidence": [
+   "metric:emailservice_latency@0..600",
+   "metric:shippingservice_latency@0..600",
+   "metric:paymentservice_latency@0..600",
+   "graph:checkoutservice->emailservice",
+   "graph:checkoutservice->paymentservice",
+   "trace:checkoutservice|op6|p90@0..600"
+  ],
+  "fault_type": "delay",
+  "ranked_services": [
+   "checkoutservice",
+   "emailservice",
+   "paymentservice"
+  ],
+  "reason": "Latency rose roughly 22-47x (median change) on emailservice, shippingservice and paymentservice after the alarm, while their cpu, mem, socket and diskio stayed flat. That pattern points to network delay, not resource stress. These three services are called only by checkoutservice, so the shared cause is more likely on checkoutservice's side (delay on its outbound calls) than three separate faults. Supporting signs are the raised p90 for checkoutservice's PaymentService/Charge call and the checkoutservice log anomalies. Confidence is limited because checkoutservice's own latency is not in the s",
+  "root_cause_service": "checkoutservice"
+ },
+ "wall_ms": 18957.2
+}

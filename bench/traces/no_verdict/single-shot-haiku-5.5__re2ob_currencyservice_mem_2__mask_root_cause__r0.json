@@ -1,0 +1,135 @@
+{
+ "arm": "single-shot-haiku-5.5",
+ "case": "re2ob_currencyservice_mem_2~mask_root_cause",
+ "cost_usd": 0.00195,
+ "error": "reply was not a JSON object",
+ "evidence_check": null,
+ "first_user_message": "Telemetry summary:\n{\"alarm\":\"An alert fired at t=0. Telemetry covers t=-600..600 s; -600..0 is the baseline.\",\"call_graph\":[{\"callee\":\"currencyservice\",\"caller\":\"checkoutservice\",\"calls\":2199,\"id\":\"graph:checkoutservice->currencyservice\"},{\"callee\":\"emailservice\",\"caller\":\"checkoutservice\",\"calls\":628,\"id\":\"graph:checkoutservice->emailservice\"},{\"callee\":\"paymentservice\",\"caller\":\"checkoutservice\",\"calls\":628,\"id\":\"graph:checkoutservice->paymentservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"checkoutservice\",\"calls\":1571,\"id\":\"graph:checkoutservice->productcatalogservice\"},{\"callee\":\"checkoutservice\",\"caller\":\"frontend\",\"calls\":628,\"id\":\"graph:frontend->checkoutservice\"},{\"callee\":\"currencyservice\",\"caller\":\"frontend\",\"calls\":52065,\"id\":\"graph:frontend->currencyservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"frontend\",\"calls\":83299,\"id\":\"graph:frontend->productcatalogservice\"},{\"callee\":\"recommendationservice\",\"caller\":\"frontend\",\"calls\":12774,\"id\":\"graph:frontend->recommendationservice\"},{\"callee\":\"productcatalogservice\",\"caller\":\"recommendationservice\",\"calls\":12774,\"id\":\"graph:recommendationservice->productcatalogservice\"}],\"note\":\"score / max_post_alarm_z = largest |robust z| of a 15 s bucket after t=0 vs t<0\",\"services\":[{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"error\",\"latency\"],\"service\":\"adservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"cartservice\"},{\"metrics\":[\"cpu\",\"mem\",\"socket\",\"workload\",\"latency\"],\"service\":\"checkoutservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"currencyservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"emailservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"error\",\"latency\"],\"service\":\"frontend\"},{\"metrics\":[\"workload\",\"error\"],\"service\":\"frontend-external\"},{\"metrics\":[\"cpu\",\"mem\",\"socket\",\"workload\",\"latency\"],\"service\":\"paymentservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"productcatalogservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\",\"workload\",\"latency\"],\"service\":\"recommendationservice\"},{\"metrics\":[\"cpu\",\"mem\",\"diskio\",\"socket\"],\"service\":\"redis\"},{\"metrics\":[\"cpu\",\"mem\",\"socket\",\"workload\",\"latency\"],\"service\":\"shippingservice\"}],\"suspect_service_metrics\":{\"adservice\":[{\"baseline_median\":0.7455,\"id\":\"metric:adservice_cpu@-600..600\",\"max_post_alarm_z\":4.74},{\"baseline_median\":112045806.9333,\"id\":\"metric:adservice_mem@-600..600\",\"max_post_alarm_z\":7.05},{\"baseline_median\":58618.8339,\"id\":\"metric:adservice_diskio@-600..600\",\"max_post_alarm_z\":5.95},{\"baseline_median\":4.0,\"id\":\"metric:adservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":14.9288,\"id\":\"metric:adservice_workload@-600..600\",\"max_post_alarm_z\":3.45},{\"baseline_median\":0.0,\"id\":\"metric:adservice_error@-600..600\",\"max_post_alarm_z\":137933.33},{\"baseline_median\":0.0046,\"id\":\"metric:adservice_latency@-600..600\",\"max_post_alarm_z\":13.47}],\"cartservice\":[{\"baseline_median\":2.4413,\"id\":\"metric:cartservice_cpu@-600..600\",\"max_post_alarm_z\":2.04},{\"baseline_median\":44792490.6667,\"id\":\"metric:cartservice_mem@-600..600\",\"max_post_alarm_z\":2.31},{\"baseline_median\":0.0,\"id\":\"metric:cartservice_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":4.0,\"id\":\"metric:cartservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":24.7822,\"id\":\"metric:cartservice_workload@-600..600\",\"max_post_alarm_z\":2.57},{\"baseline_median\":0.0049,\"id\":\"metric:cartservice_latency@-600..600\",\"max_post_alarm_z\":57.61}],\"checkoutservice\":[{\"baseline_median\":0.386,\"id\":\"metric:checkoutservice_cpu@-600..600\",\"max_post_alarm_z\":1.64},{\"baseline_median\":12047701.3333,\"id\":\"metric:checkoutservice_mem@-600..600\",\"max_post_alarm_z\":1.66},{\"baseline_median\":9.0,\"id\":\"metric:checkoutservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":0.8489,\"id\":\"metric:checkoutservice_workload@-600..600\",\"max_post_alarm_z\":1.28},{\"baseline_median\":0.2216,\"id\":\"metric:checkoutservice_latency@-600..600\",\"max_post_alarm_z\":158.57}],\"frontend\":[{\"baseline_median\":7.9016,\"id\":\"metric:frontend_cpu@-600..600\",\"max_post_alarm_z\":7.02},{\"baseline_median\":15953510.4,\"id\":\"metric:frontend_mem@-600..600\",\"max_post_alarm_z\":5.55},{\"baseline_median\":0.0,\"id\":\"metric:frontend_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":25.0,\"id\":\"metric:frontend_socket@-600..600\",\"max_post_alarm_z\":76.67},{\"baseline_median\":12.8222,\"id\":\"metric:frontend_workload@-600..600\",\"max_post_alarm_z\":1.83},{\"baseline_median\":0.0,\"id\":\"metric:frontend_error@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":0.1879,\"id\":\"metric:frontend_latency@-600..600\",\"max_post_alarm_z\":123.99}],\"recommendationservice\":[{\"baseline_median\":2.7671,\"id\":\"metric:recommendationservice_cpu@-600..600\",\"max_post_alarm_z\":2.95},{\"baseline_median\":45982378.6667,\"id\":\"metric:recommendationservice_mem@-600..600\",\"max_post_alarm_z\":5.58},{\"baseline_median\":0.0,\"id\":\"metric:recommendationservice_diskio@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":4.0,\"id\":\"metric:recommendationservice_socket@-600..600\",\"max_post_alarm_z\":0.0},{\"baseline_median\":18.4597,\"id\":\"metric:recommendationservice_workload@-600..600\",\"max_post_alarm_z\":2.47},{\"baseline_median\":0.0096,\"id\":\"metric:recommendationservice_latency@-600..600\",\"max_post_alarm_z\":151.25}]},\"top_log_template_anomalies\":[{\"direction\":\"up\",\"id\":\"log:frontend:302e9858@0..600\",\"median_change_pct\":null,\"score\":1000000.0,\"template\":\"failed to retrieve ads\"},{\"direction\":\"up\",\"id\":\"log:redis:09b54da9@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * <n> changes in <n> seconds. Saving...\"},{\"direction\":\"up\",\"id\":\"log:redis:2165b181@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * Background saving started by pid <n>\"},{\"direction\":\"up\",\"id\":\"log:redis:245f5438@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:C <n> Jan <n> <n>:<n>:<n> * DB saved on disk\"},{\"direction\":\"up\",\"id\":\"log:redis:5f8527d5@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:M <n> Jan <n> <n>:<n>:<n> * Background saving terminated with success\"},{\"direction\":\"up\",\"id\":\"log:redis:92d33b8d@0..600\",\"median_change_pct\":null,\"score\":4.59,\"template\":\"<n>:C <n> Jan <n> <n>:<n>:<n> * Fork CoW for RDB: current <n> MB, peak <n> MB, average <n> MB\"},{\"direction\":\"down\",\"id\":\"log:checkoutservice:a4d35b4c@0..600\",\"median_change_pct\":-50.0,\"score\":4.0,\"template\":\"[PlaceOrder] user_id=\\\"<*>\\\" user_currency=\\\"USD\"},{\"direction\":\"down\",\"id\":\"log:paymentservice:f93cdcef@0..600\",\"median_change_pct\":-25.0,\"score\":4.0,\"template\":\"Transaction processed: visa ending <n> Amount: USD<n>\"}],\"top_metric_anomalies\":[{\"direction\":\"up\",\"id\":\"metric:adservice_error@0..600\",\"median_change_pct\":null,\"score\":137933.33},{\"direction\":\"up\",\"id\":\"metric:checkoutservice_latency@0..600\",\"median_change_pct\":768.9,\"score\":158.57},{\"direction\":\"up\",\"id\":\"metric:recommendationservice_latency@0..600\",\"median_change_pct\":125.3,\"score\":151.25},{\"direction\":\"up\",\"id\":\"metric:frontend_latency@0..600\",\"median_change_pct\":758.4,\"score\":123.99},{\"direction\":\"up\",\"id\":\"metric:frontend_socket@0..600\",\"median_change_pct\":16.0,\"score\":76.67},{\"direction\":\"up\",\"id\":\"metric:cartservice_latency@0..600\",\"median_change_pct\":86.7,\"score\":57.61},{\"direction\":\"up\",\"id\":\"metric:productcatalogservice_latency@0..600\",\"median_change_pct\":4.0,\"score\":20.11},{\"direction\":\"up\",\"id\":\"metric:adservice_latency@0..600\",\"median_change_pct\":3.4,\"score\":13.47},{\"direction\":\"up\",\"id\":\"metric:emailservice_mem@0..600\",\"median_change_pct\":0.3,\"score\":12.92},{\"direction\":\"down\",\"id\":\"metric:redis_cpu@0..600\",\"median_change_pct\":-12.2,\"score\":7.14},{\"direction\":\"up\",\"id\":\"metric:adservice_mem@0..600\",\"median_change_pct\":0.4,\"score\":7.05},{\"direction\":\"down\",\"id\":\"metric:frontend_cpu@0..600\",\"median_change_pct\":-24.4,\"score\":7.02}],\"top_trace_anomalies\":[{\"direction\":\"up\",\"id\":\"trace:frontend|op1|err@0..600\",\"median_change_pct\":null,\"operation\":\"hipstershop.AdService/GetAds\",\"score\":21505.38},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op1|p90@0..600\",\"median_change_pct\":24.2,\"operation\":\"hipstershop.CartService/EmptyCart\",\"score\":566.29},{\"direction\":\"up\",\"id\":\"trace:frontend|op3|p90@0..600\",\"median_change_pct\":96.6,\"operation\":\"hipstershop.CartService/GetCart\",\"score\":335.75},{\"direction\":\"up\",\"id\":\"trace:frontend|op2|p90@0..600\",\"median_change_pct\":29.4,\"operation\":\"hipstershop.CartService/AddItem\",\"score\":164.68},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op10|p90@0..600\",\"median_change_pct\":8.7,\"operation\":\"opentelemetry.proto.collector.trace.v1.TraceService/Export\",\"score\":151.02},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op2|p90@0..600\",\"median_change_pct\":19.4,\"operation\":\"hipstershop.CartService/GetCart\",\"score\":138.3},{\"direction\":\"up\",\"id\":\"trace:productcatalogservice|op0|p90@0..600\",\"median_change_pct\":-4.2,\"operation\":\"grpc.health.v1.Health/Check\",\"score\":90.72},{\"direction\":\"up\",\"id\":\"trace:frontend|op9|p90@0..600\",\"median_change_pct\":105.8,\"operation\":\"hipstershop.RecommendationService/ListRecommendations\",\"score\":78.59},{\"direction\":\"up\",\"id\":\"trace:checkoutservice|op7|p90@0..600\",\"median_change_pct\":35.3,\"operation\":\"hipstershop.ProductCatalogService/GetProduct\",\"score\":57.16},{\"direction\":\"up\",\"id\":\"trace:frontend|op0|p90@0..600\",\"median_change_pct\":718.4,\"operation\":\"frontend\",\"score\":52.95}]}",
+ "label": {
+  "fault": "mem",
+  "service": "currencyservice"
+ },
+ "model": "us.anthropic.claude-haiku-5-5",
+ "model_ms": 15004.8,
+ "n_tool_calls": 0,
+ "prompt_version": "v2",
+ "repeat": 0,
+ "returned_ids": [
+  "graph:checkoutservice->currencyservice",
+  "graph:checkoutservice->emailservice",
+  "graph:checkoutservice->paymentservice",
+  "graph:checkoutservice->productcatalogservice",
+  "graph:frontend->checkoutservice",
+  "graph:frontend->currencyservice",
+  "graph:frontend->productcatalogservice",
+  "graph:frontend->recommendationservice",
+  "graph:recommendationservice->productcatalogservice",
+  "log:checkoutservice:a4d35b4c@0..600",
+  "log:frontend:302e9858@0..600",
+  "log:paymentservice:f93cdcef@0..600",
+  "log:redis:09b54da9@0..600",
+  "log:redis:2165b181@0..600",
+  "log:redis:245f5438@0..600",
+  "log:redis:5f8527d5@0..600",
+  "log:redis:92d33b8d@0..600",
+  "metric:adservice_cpu@-600..600",
+  "metric:adservice_diskio@-600..600",
+  "metric:adservice_error@-600..600",
+  "metric:adservice_error@0..600",
+  "metric:adservice_latency@-600..600",
+  "metric:adservice_latency@0..600",
+  "metric:adservice_mem@-600..600",
+  "metric:adservice_mem@0..600",
+  "metric:adservice_socket@-600..600",
+  "metric:adservice_workload@-600..600",
+  "metric:cartservice_cpu@-600..600",
+  "metric:cartservice_diskio@-600..600",
+  "metric:cartservice_latency@-600..600",
+  "metric:cartservice_latency@0..600",
+  "metric:cartservice_mem@-600..600",
+  "metric:cartservice_socket@-600..600",
+  "metric:cartservice_workload@-600..600",
+  "metric:checkoutservice_cpu@-600..600",
+  "metric:checkoutservice_latency@-600..600",
+  "metric:checkoutservice_latency@0..600",
+  "metric:checkoutservice_mem@-600..600",
+  "metric:checkoutservice_socket@-600..600",
+  "metric:checkoutservice_workload@-600..600",
+  "metric:emailservice_mem@0..600",
+  "metric:frontend_cpu@-600..600",
+  "metric:frontend_cpu@0..600",
+  "metric:frontend_diskio@-600..600",
+  "metric:frontend_error@-600..600",
+  "metric:frontend_latency@-600..600",
+  "metric:frontend_latency@0..600",
+  "metric:frontend_mem@-600..600",
+  "metric:frontend_socket@-600..600",
+  "metric:frontend_socket@0..600",
+  "metric:frontend_workload@-600..600",
+  "metric:productcatalogservice_latency@0..600",
+  "metric:recommendationservice_cpu@-600..600",
+  "metric:recommendationservice_diskio@-600..600",
+  "metric:recommendationservice_latency@-600..600",
+  "metric:recommendationservice_latency@0..600",
+  "metric:recommendationservice_mem@-600..600",
+  "metric:recommendationservice_socket@-600..600",
+  "metric:recommendationservice_workload@-600..600",
+  "metric:redis_cpu@0..600",
+  "trace:checkoutservice|op10|p90@0..600",
+  "trace:checkoutservice|op1|p90@0..600",
+  "trace:checkoutservice|op2|p90@0..600",
+  "trace:checkoutservice|op7|p90@0..600",
+  "trace:frontend|op0|p90@0..600",
+  "trace:frontend|op1|err@0..600",
+  "trace:frontend|op2|p90@0..600",
+  "trace:frontend|op3|p90@0..600",
+  "trace:frontend|op9|p90@0..600",
+  "trace:productcatalogservice|op0|p90@0..600"
+ ],
+ "run_id": "0e65735b7a21",
+ "simulated": false,
+ "status": "parse_error",
+ "steps": [
+  {
+   "i": 0,
+   "model_turn": {
+    "latency_ms": 15004.8,
+    "message": {
+     "content": [
+      {
+       "reasoningContent": {
+        "reasoningText": {
+         "signature": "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",
+         "text": ""
+        }
+       }
+      },
+      {
+       "text": "{\"abstain\": false, \"root_cause_service\": \"cartservice\", \"fault_type\": \"delay\", \"ranked_services\": [\"cartservice\", \"adservice\", \"checkoutservice\"], \"evidence\": [\"metric:cartservice_latency@0..600\", \"trace:frontend|op3|p90@0..600\", \"trace:checkoutservice|op2|p90@0..600\", \"metric:cartservice_cpu@-600..600\"], \"confidence\": 0.4, \"reason\": \"cartservice's own latency rose a median 86.7% after the alarm, while its cpu and mem medians stayed roughly flat, which is consistent with added network delay rather than resource stress. Its callers show matching slowdowns on GetCart (frontend op3 p90 +96.6%, checkoutservice op2 p90 +19.4%). The adservice error and log signals are strong but have zero baselines, so their z-scores overstate them, and adservice latency moved only 3.4%. Frontend and checkout latency are loud"
+      }
+     ],
+     "role": "assistant"
+    },
+    "model": "us.anthropic.claude-haiku-5-5",
+    "simulated": false,
+    "stop_reason": "max_tokens",
+    "usage": {
+     "cache_read_tokens": 644,
+     "cache_write_tokens": 0,
+     "input_tokens": 4431,
+     "output_tokens": 3000
+    }
+   },
+   "tool_calls": []
+  }
+ ],
+ "usage": {
+  "cache_read_tokens": 644,
+  "cache_write_tokens": 0,
+  "input_tokens": 4431,
+  "output_tokens": 3000
+ },
+ "variant": "mask_root_cause",
+ "verdict": null,
+ "wall_ms": 31972.4
+}

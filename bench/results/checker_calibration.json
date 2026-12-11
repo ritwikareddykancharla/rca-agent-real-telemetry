@@ -1,0 +1,65 @@
+{
+ "cases": 60,
+ "results": {
+  "pseudo_alarm_all_series/logs": {
+   "anomalous": 70,
+   "rate": 0.027142303218301668,
+   "series": 2579
+  },
+  "pseudo_alarm_all_series/metrics": {
+   "anomalous": 203,
+   "rate": 0.053071895424836604,
+   "series": 3825
+  },
+  "pseudo_alarm_all_series/traces": {
+   "anomalous": 559,
+   "rate": 0.08393393393393393,
+   "series": 6660
+  },
+  "pseudo_alarm_root_cause_series/logs": {
+   "anomalous": 3,
+   "rate": 0.0196078431372549,
+   "series": 153
+  },
+  "pseudo_alarm_root_cause_series/metrics": {
+   "anomalous": 17,
+   "rate": 0.04899135446685879,
+   "series": 347
+  },
+  "pseudo_alarm_root_cause_series/traces": {
+   "anomalous": 63,
+   "rate": 0.07608695652173914,
+   "series": 828
+  },
+  "real_alarm_all_series/logs": {
+   "anomalous": 599,
+   "rate": 0.23226056611089568,
+   "series": 2579
+  },
+  "real_alarm_all_series/metrics": {
+   "anomalous": 845,
+   "rate": 0.22091503267973855,
+   "series": 3825
+  },
+  "real_alarm_all_series/traces": {
+   "anomalous": 1563,
+   "rate": 0.23468468468468467,
+   "series": 6660
+  },
+  "real_alarm_root_cause_series/logs": {
+   "anomalous": 34,
+   "rate": 0.2222222222222222,
+   "series": 153
+  },
+  "real_alarm_root_cause_series/metrics": {
+   "anomalous": 229,
+   "rate": 0.659942363112392,
+   "series": 347
+  },
+  "real_alarm_root_cause_series/traces": {
+   "anomalous": 281,
+   "rate": 0.3393719806763285,
+   "series": 828
+  }
+ }
+}

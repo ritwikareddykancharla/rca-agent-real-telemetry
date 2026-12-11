@@ -1,0 +1,49 @@
+{
+ "by_arm": {
+  "agent-haiku-5.5": {
+   "differs": [],
+   "identical": 270,
+   "model_cost_usd_on_replay": 0.0,
+   "original_wall_ms_p50": 10932.5,
+   "replay_ms_p50": 1886.4,
+   "runs": 270,
+   "tool_results": 2441,
+   "tool_results_matched": 2441
+  },
+  "agent-haiku-5.5-noscan": {
+   "differs": [],
+   "identical": 270,
+   "model_cost_usd_on_replay": 0.0,
+   "original_wall_ms_p50": 12445.1,
+   "replay_ms_p50": 1381.1,
+   "runs": 270,
+   "tool_results": 3180,
+   "tool_results_matched": 3180
+  },
+  "agent-qwen3-235b": {
+   "differs": [],
+   "identical": 270,
+   "model_cost_usd_on_replay": 0.0,
+   "original_wall_ms_p50": 14600.9,
+   "replay_ms_p50": 4455.2,
+   "runs": 270,
+   "tool_results": 3062,
+   "tool_results_matched": 3062
+  },
+  "agent-sonnet-5.5": {
+   "differs": [],
+   "identical": 270,
+   "model_cost_usd_on_replay": 0.0,
+   "original_wall_ms_p50": 9195.7,
+   "replay_ms_p50": 1249.2,
+   "runs": 270,
+   "tool_results": 1712,
+   "tool_results_matched": 1712
+  }
+ },
+ "seconds": 496.1,
+ "total": {
+  "identical": 1080,
+  "runs": 1080
+ }
+}

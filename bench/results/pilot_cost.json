@@ -1,0 +1,22 @@
+{
+ "note": "Pilot on 5 dev cases (repetition 1), one run per arm, prompt v1, before any test-split run. Per-run cost of ablated runs is assumed 1.3x the original-case cost (more tool calls before abstaining), as seen in the Haiku dev runs.",
+ "pilot_cases": ["re2ob_checkoutservice_cpu_1", "re2ob_currencyservice_delay_1", "re2ob_emailservice_mem_1", "re2ob_productcatalogservice_loss_1", "re2ob_recommendationservice_socket_1"],
+ "pilot_cost_per_run_usd": {"agent-haiku-5.5": 0.0024, "agent-sonnet-5.5": 0.0243, "agent-qwen3-235b": 0.0077, "single-shot-sonnet-5.5": 0.0151},
+ "pilot_spend_usd": 0.2472,
+ "dev_tuning_spend_usd": {"haiku_dev_v1_first_pass_incl_14_errored_runs": 0.120, "haiku_dev_v1_rerun_of_errored": 0.040, "haiku_dev_v2": 0.126},
+ "estimate_test_split_usd": {
+  "runs_per_arm_k3": 270,
+  "agent-haiku-5.5": 0.75,
+  "agent-haiku-5.5-noscan": 0.75,
+  "single-shot-haiku-5.5": 0.30,
+  "agent-sonnet-5.5": 7.60,
+  "agent-qwen3-235b": 2.40,
+  "single-shot-sonnet-5.5_k1": 1.40,
+  "fork_experiment": 0.50,
+  "total": 13.70
+ },
+ "decision": "Estimated total with pilot and dev spend is about 14.3 USD against a 15 USD cap, so single-shot Sonnet runs with k=1 only, each invocation carries its own budget stop, and the arms run cheapest first so that Sonnet and Qwen can be cut short if the estimate is off.",
+ "cost_usd_not_in_raw_traces": 0.4102,
+ "cost_usd_note": "pilot runs (bench/results/raw_pilot) plus the prompt-v1 dev runs (bench/results/dev_history); the prompt-v2 dev runs are in bench/results/raw and counted from there",
+ "cost_usd": 0.4102
+}

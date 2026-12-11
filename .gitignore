@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/raw/
+data/derived/
+*.pyc
+.DS_Store
+bench/results/raw/
+bench/results/raw_pilot/
+bench/results/dev_history/*/

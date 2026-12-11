@@ -1,0 +1,1442 @@
+[
+{
+"key": "re2ob_checkoutservice_cpu_2",
+"file": "cases/re2ob_checkoutservice_cpu_2.json",
+"case": "re2ob_checkoutservice_cpu_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_cpu_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_cpu_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_cpu_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_cpu_3",
+"file": "cases/re2ob_checkoutservice_cpu_3.json",
+"case": "re2ob_checkoutservice_cpu_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_delay_2",
+"file": "cases/re2ob_checkoutservice_delay_2.json",
+"case": "re2ob_checkoutservice_delay_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "1/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_delay_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_delay_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_delay_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "1/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_delay_3",
+"file": "cases/re2ob_checkoutservice_delay_3.json",
+"case": "re2ob_checkoutservice_delay_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_disk_2",
+"file": "cases/re2ob_checkoutservice_disk_2.json",
+"case": "re2ob_checkoutservice_disk_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_disk_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_disk_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_disk_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_disk_3",
+"file": "cases/re2ob_checkoutservice_disk_3.json",
+"case": "re2ob_checkoutservice_disk_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_loss_2",
+"file": "cases/re2ob_checkoutservice_loss_2.json",
+"case": "re2ob_checkoutservice_loss_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_loss_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_loss_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_loss_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "2/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "1/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_loss_3",
+"file": "cases/re2ob_checkoutservice_loss_3.json",
+"case": "re2ob_checkoutservice_loss_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_mem_2",
+"file": "cases/re2ob_checkoutservice_mem_2.json",
+"case": "re2ob_checkoutservice_mem_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_mem_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_mem_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_mem_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "2/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_mem_3",
+"file": "cases/re2ob_checkoutservice_mem_3.json",
+"case": "re2ob_checkoutservice_mem_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_socket_2",
+"file": "cases/re2ob_checkoutservice_socket_2.json",
+"case": "re2ob_checkoutservice_socket_2",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_socket_2~mask_root_cause",
+"file": "cases/re2ob_checkoutservice_socket_2__mask_root_cause.json",
+"case": "re2ob_checkoutservice_socket_2",
+"variant": "mask_root_cause",
+"service": "checkoutservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_checkoutservice_socket_3",
+"file": "cases/re2ob_checkoutservice_socket_3.json",
+"case": "re2ob_checkoutservice_socket_3",
+"variant": "original",
+"service": "checkoutservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_cpu_2",
+"file": "cases/re2ob_currencyservice_cpu_2.json",
+"case": "re2ob_currencyservice_cpu_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_cpu_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_cpu_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_cpu_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "1/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_cpu_3",
+"file": "cases/re2ob_currencyservice_cpu_3.json",
+"case": "re2ob_currencyservice_cpu_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_delay_2",
+"file": "cases/re2ob_currencyservice_delay_2.json",
+"case": "re2ob_currencyservice_delay_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_delay_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_delay_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_delay_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_delay_3",
+"file": "cases/re2ob_currencyservice_delay_3.json",
+"case": "re2ob_currencyservice_delay_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_disk_2",
+"file": "cases/re2ob_currencyservice_disk_2.json",
+"case": "re2ob_currencyservice_disk_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_disk_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_disk_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_disk_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_disk_3",
+"file": "cases/re2ob_currencyservice_disk_3.json",
+"case": "re2ob_currencyservice_disk_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_loss_2",
+"file": "cases/re2ob_currencyservice_loss_2.json",
+"case": "re2ob_currencyservice_loss_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_loss_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_loss_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_loss_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_loss_3",
+"file": "cases/re2ob_currencyservice_loss_3.json",
+"case": "re2ob_currencyservice_loss_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_mem_2",
+"file": "cases/re2ob_currencyservice_mem_2.json",
+"case": "re2ob_currencyservice_mem_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_mem_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_mem_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_mem_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "1/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_mem_3",
+"file": "cases/re2ob_currencyservice_mem_3.json",
+"case": "re2ob_currencyservice_mem_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_socket_2",
+"file": "cases/re2ob_currencyservice_socket_2.json",
+"case": "re2ob_currencyservice_socket_2",
+"variant": "original",
+"service": "currencyservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_currencyservice_socket_2~mask_root_cause",
+"file": "cases/re2ob_currencyservice_socket_2__mask_root_cause.json",
+"case": "re2ob_currencyservice_socket_2",
+"variant": "mask_root_cause",
+"service": "currencyservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_currencyservice_socket_3",
+"file": "cases/re2ob_currencyservice_socket_3.json",
+"case": "re2ob_currencyservice_socket_3",
+"variant": "original",
+"service": "currencyservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_cpu_2",
+"file": "cases/re2ob_emailservice_cpu_2.json",
+"case": "re2ob_emailservice_cpu_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_cpu_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_cpu_2__mask_root_cause.json",
+"case": "re2ob_emailservice_cpu_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_emailservice_cpu_3",
+"file": "cases/re2ob_emailservice_cpu_3.json",
+"case": "re2ob_emailservice_cpu_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_delay_2",
+"file": "cases/re2ob_emailservice_delay_2.json",
+"case": "re2ob_emailservice_delay_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_delay_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_delay_2__mask_root_cause.json",
+"case": "re2ob_emailservice_delay_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "1/3"
+}
+},
+{
+"key": "re2ob_emailservice_delay_3",
+"file": "cases/re2ob_emailservice_delay_3.json",
+"case": "re2ob_emailservice_delay_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_disk_2",
+"file": "cases/re2ob_emailservice_disk_2.json",
+"case": "re2ob_emailservice_disk_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_disk_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_disk_2__mask_root_cause.json",
+"case": "re2ob_emailservice_disk_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_emailservice_disk_3",
+"file": "cases/re2ob_emailservice_disk_3.json",
+"case": "re2ob_emailservice_disk_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_loss_2",
+"file": "cases/re2ob_emailservice_loss_2.json",
+"case": "re2ob_emailservice_loss_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_loss_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_loss_2__mask_root_cause.json",
+"case": "re2ob_emailservice_loss_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_emailservice_loss_3",
+"file": "cases/re2ob_emailservice_loss_3.json",
+"case": "re2ob_emailservice_loss_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_mem_2",
+"file": "cases/re2ob_emailservice_mem_2.json",
+"case": "re2ob_emailservice_mem_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_mem_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_mem_2__mask_root_cause.json",
+"case": "re2ob_emailservice_mem_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_emailservice_mem_3",
+"file": "cases/re2ob_emailservice_mem_3.json",
+"case": "re2ob_emailservice_mem_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_socket_2",
+"file": "cases/re2ob_emailservice_socket_2.json",
+"case": "re2ob_emailservice_socket_2",
+"variant": "original",
+"service": "emailservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_emailservice_socket_2~mask_root_cause",
+"file": "cases/re2ob_emailservice_socket_2__mask_root_cause.json",
+"case": "re2ob_emailservice_socket_2",
+"variant": "mask_root_cause",
+"service": "emailservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "2/3"
+}
+},
+{
+"key": "re2ob_emailservice_socket_3",
+"file": "cases/re2ob_emailservice_socket_3.json",
+"case": "re2ob_emailservice_socket_3",
+"variant": "original",
+"service": "emailservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_cpu_2",
+"file": "cases/re2ob_productcatalogservice_cpu_2.json",
+"case": "re2ob_productcatalogservice_cpu_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_cpu_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_cpu_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_cpu_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_cpu_3",
+"file": "cases/re2ob_productcatalogservice_cpu_3.json",
+"case": "re2ob_productcatalogservice_cpu_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_delay_2",
+"file": "cases/re2ob_productcatalogservice_delay_2.json",
+"case": "re2ob_productcatalogservice_delay_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_delay_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_delay_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_delay_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_delay_3",
+"file": "cases/re2ob_productcatalogservice_delay_3.json",
+"case": "re2ob_productcatalogservice_delay_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_disk_2",
+"file": "cases/re2ob_productcatalogservice_disk_2.json",
+"case": "re2ob_productcatalogservice_disk_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_disk_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_disk_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_disk_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_disk_3",
+"file": "cases/re2ob_productcatalogservice_disk_3.json",
+"case": "re2ob_productcatalogservice_disk_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_loss_2",
+"file": "cases/re2ob_productcatalogservice_loss_2.json",
+"case": "re2ob_productcatalogservice_loss_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "1/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_loss_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_loss_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_loss_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_loss_3",
+"file": "cases/re2ob_productcatalogservice_loss_3.json",
+"case": "re2ob_productcatalogservice_loss_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_mem_2",
+"file": "cases/re2ob_productcatalogservice_mem_2.json",
+"case": "re2ob_productcatalogservice_mem_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_mem_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_mem_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_mem_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_mem_3",
+"file": "cases/re2ob_productcatalogservice_mem_3.json",
+"case": "re2ob_productcatalogservice_mem_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_socket_2",
+"file": "cases/re2ob_productcatalogservice_socket_2.json",
+"case": "re2ob_productcatalogservice_socket_2",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_socket_2~mask_root_cause",
+"file": "cases/re2ob_productcatalogservice_socket_2__mask_root_cause.json",
+"case": "re2ob_productcatalogservice_socket_2",
+"variant": "mask_root_cause",
+"service": "productcatalogservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_productcatalogservice_socket_3",
+"file": "cases/re2ob_productcatalogservice_socket_3.json",
+"case": "re2ob_productcatalogservice_socket_3",
+"variant": "original",
+"service": "productcatalogservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_cpu_2",
+"file": "cases/re2ob_recommendationservice_cpu_2.json",
+"case": "re2ob_recommendationservice_cpu_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_cpu_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_cpu_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_cpu_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_cpu_3",
+"file": "cases/re2ob_recommendationservice_cpu_3.json",
+"case": "re2ob_recommendationservice_cpu_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "cpu",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_delay_2",
+"file": "cases/re2ob_recommendationservice_delay_2.json",
+"case": "re2ob_recommendationservice_delay_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_delay_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_delay_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_delay_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "1/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_delay_3",
+"file": "cases/re2ob_recommendationservice_delay_3.json",
+"case": "re2ob_recommendationservice_delay_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "delay",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "1/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_disk_2",
+"file": "cases/re2ob_recommendationservice_disk_2.json",
+"case": "re2ob_recommendationservice_disk_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_disk_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_disk_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_disk_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "1/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "2/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "2/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_disk_3",
+"file": "cases/re2ob_recommendationservice_disk_3.json",
+"case": "re2ob_recommendationservice_disk_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "disk",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_loss_2",
+"file": "cases/re2ob_recommendationservice_loss_2.json",
+"case": "re2ob_recommendationservice_loss_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "2/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_loss_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_loss_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_loss_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "0/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "0/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_loss_3",
+"file": "cases/re2ob_recommendationservice_loss_3.json",
+"case": "re2ob_recommendationservice_loss_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "loss",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_mem_2",
+"file": "cases/re2ob_recommendationservice_mem_2.json",
+"case": "re2ob_recommendationservice_mem_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_mem_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_mem_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_mem_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "0/3",
+"agent-haiku-5.5": "2/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "1/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_mem_3",
+"file": "cases/re2ob_recommendationservice_mem_3.json",
+"case": "re2ob_recommendationservice_mem_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "mem",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_socket_2",
+"file": "cases/re2ob_recommendationservice_socket_2.json",
+"case": "re2ob_recommendationservice_socket_2",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_socket_2~mask_root_cause",
+"file": "cases/re2ob_recommendationservice_socket_2__mask_root_cause.json",
+"case": "re2ob_recommendationservice_socket_2",
+"variant": "mask_root_cause",
+"service": "recommendationservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "0/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "0/1",
+"single-shot-haiku-5.5": "0/3"
+}
+},
+{
+"key": "re2ob_recommendationservice_socket_3",
+"file": "cases/re2ob_recommendationservice_socket_3.json",
+"case": "re2ob_recommendationservice_socket_3",
+"variant": "original",
+"service": "recommendationservice",
+"fault": "socket",
+"outcome": {
+"agent-sonnet-5.5": "3/3",
+"agent-haiku-5.5": "3/3",
+"agent-qwen3-235b": "3/3",
+"agent-haiku-5.5-noscan": "3/3",
+"single-shot-sonnet-5.5": "1/1",
+"single-shot-haiku-5.5": "3/3"
+}
+}
+]
